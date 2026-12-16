@@ -2,6 +2,12 @@
 
 On-device neural manga panel detection for old e-readers. Runs on a 2018 Kindle Paperwhite 4 (1 GHz single-core ARMv7, 490 MB RAM) in ~22 MB peak RAM, no Python, no server.
 
+[Prebuilt ARMv7 / x86_64 binaries + INT8 weights (v0.1.0)](https://github.com/shreif0/tiny-manga-panel-detector/releases/tag/v0.1.0)
+
+<p align="center">
+  <img src="assets/demo.gif" alt="Live panel-to-panel manga detection demo" width="820">
+</p>
+
 ## Numbers (Kindle PW4, 1 GHz Cortex-A9)
 
 | setup | peak RAM | idle RAM | time / page | page flip | reading order |
