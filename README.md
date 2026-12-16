@@ -2,6 +2,8 @@
 
 On-device neural manga panel detection for old e-readers (~22 MB peak RAM on a 2018 Kindle, no Python, no server).
 
+[Live Demo (HF Space)](https://huggingface.co/spaces/skeha/tiny-manga-panel-detector) · [INT8 Weights (Hugging Face)](https://huggingface.co/skeha/tiny-manga-panel-detector) · [KOReader Plugin Zip](https://github.com/shreif0/tiny-manga-panel-detector/releases/latest/download/tinypanel.koplugin-armv7.zip)
+
 <p align="center">
   <img src="assets/demo.gif" alt="Live panel-to-panel manga detection demo" width="820">
 </p>
